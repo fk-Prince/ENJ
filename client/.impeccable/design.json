@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T18:48:27.420Z",
+  "title": "Design System: ENJ eLMS",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Laurel Green",
+        "canonical": "#3D7031",
+        "tonalRamp": [
+          "#203A1C",
+          "#294823",
+          "#325A29",
+          "#3D7031",
+          "#4F8A3D",
+          "#6FA35A",
+          "#BFD9B3",
+          "#F1F7EE"
+        ]
+      },
+      "secondary": {
+        "role": "secondary",
+        "displayName": "Night Navy",
+        "canonical": "#0C2B4B",
+        "tonalRamp": [
+          "#081E36",
+          "#0C2B4B",
+          "#163B61",
+          "#1F4D7A",
+          "#346690",
+          "#5F86AC",
+          "#CFE0EE",
+          "#F3F6FA"
+        ]
+      },
+      "accent": {
+        "role": "tertiary",
+        "displayName": "Lettering Gold",
+        "canonical": "#F6B91A",
+        "tonalRamp": [
+          "#9C6D08",
+          "#D09508",
+          "#F6B91A",
+          "#FBC83D",
+          "#FFD766",
+          "#FFE294",
+          "#FFEFC2",
+          "#FFF9E8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Slide headings only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation, buttons and field labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "header",
+        "value": "0 1px 6px rgb(12 43 75 / 0.14)",
+        "purpose": "Sticky header"
+      },
+      {
+        "name": "popup",
+        "value": "0 8px 28px rgb(8 30 54 / 0.28)",
+        "purpose": "Login popup"
+      }
+    ],
+    "motion": [
+      {
+        "name": "out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Popup, panel and slides"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action.",
+      "html": "<button class=\"ds-button-primary\">Log in</button>",
+      "css": ".ds-button-primary{background:#3D7031;color:#fff;min-height:44px;padding:10px 28px;border:0;border-radius:9999px;font:500 15px Poppins,sans-serif;cursor:pointer;transition:background .2s}.ds-button-primary:hover{background:#325A29}.ds-button-primary:focus-visible{outline:3px solid #F6B91A;outline-offset:2px}"
+    },
+    {
+      "name": "Dark Button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Going back or a second choice.",
+      "html": "<button class=\"ds-button-dark\">Log in</button>",
+      "css": ".ds-button-dark{background:#0C2B4B;color:#fff;min-height:44px;padding:10px 28px;border:0;border-radius:9999px;font:500 15px Poppins,sans-serif;cursor:pointer;transition:background .2s}.ds-button-dark:hover{background:#163B61}.ds-button-dark:focus-visible{outline:3px solid #F6B91A;outline-offset:2px}"
+    },
+    {
+      "name": "Light Button",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "The main action on a photo.",
+      "html": "<button class=\"ds-button-light\">Log in</button>",
+      "css": ".ds-button-light{background:#fff;color:#0C2B4B;min-height:44px;padding:10px 28px;border:0;border-radius:9999px;font:500 15px Poppins,sans-serif;cursor:pointer;transition:background .2s}.ds-button-light:hover{background:#FFD766}.ds-button-light:focus-visible{outline:3px solid #F6B91A;outline-offset:2px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Form field with its label.",
+      "html": "<label class=\"ds-label\">User ID<input class=\"ds-input\"></label>",
+      "css": ".ds-label{font:500 15px Poppins,sans-serif;color:#081E36}.ds-input{display:block;width:100%;height:44px;margin-top:6px;padding:0 12px;border:1px solid #5F86AC;border-radius:8px;box-sizing:border-box}.ds-input:focus{border-color:#3D7031;outline:2px solid #3D7031}"
+    },
+    {
+      "name": "Navigation Link",
+      "kind": "nav",
+      "description": "Header link.",
+      "html": "<a class=\"ds-nav\" href=\"#\">FAQ</a>",
+      "css": ".ds-nav{display:inline-block;padding:10px 16px;border-radius:9999px;color:#0C2B4B;font:500 15px Poppins,sans-serif;text-decoration:none}.ds-nav:hover{background:#E3EBF3}.ds-nav:focus-visible{outline:3px solid #F6B91A}"
+    }
+  ],
+  "narrative": {
+    "overview": "A familiar school portal in ENJ's own colors. The page structure follows the STI eLMS landing page at the owner's request; the branding, copy, photos and illustrations are ENJ's own or free to use.\n\nAll colors and fonts live in `tailwind.theme.ts`. Change them there, never inside a component.",
+    "keyCharacteristics": [
+      "Navy, laurel green and gold, taken from the school seal",
+      "Full-width photos with a navy shade behind white text",
+      "Fully rounded buttons",
+      "Flat illustrations built from the seal's gear and book"
+    ],
+    "rules": [],
+    "dos": [
+      "Do use the theme colors (`primary`, `secondary`, `accent`, `page`, `danger`).",
+      "Do keep white text on photos above the navy shade.",
+      "Do give every animation a version for people who turn animations off."
+    ],
+    "donts": [
+      "Don't use STI's logo, photos or illustrations.",
+      "Don't put white text on gold; it is too hard to read.",
+      "Don't show numbers ENJ has not confirmed."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "bb36166338617563e50f197edfacf4507140d9fd76aae33a5b096f48730814e7"
+  }
+}
